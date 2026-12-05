@@ -1,0 +1,34 @@
+[
+  {
+    "config": {
+      "name": "generativelanguage.googleapis.com",
+      "title": "Generative Language API"
+    },
+    "name": "projects/111111111111/services/generativelanguage.googleapis.com",
+    "state": "ENABLED"
+  },
+  {
+    "config": {
+      "name": "run.googleapis.com",
+      "title": "Cloud Run Admin API"
+    },
+    "name": "projects/111111111111/services/run.googleapis.com",
+    "state": "ENABLED"
+  },
+  {
+    "config": {
+      "name": "compute.googleapis.com",
+      "title": "Compute Engine API"
+    },
+    "name": "projects/111111111111/services/compute.googleapis.com",
+    "state": "ENABLED"
+  },
+  {
+    "config": {
+      "name": "apikeys.googleapis.com",
+      "title": "API Keys API"
+    },
+    "name": "projects/111111111111/services/apikeys.googleapis.com",
+    "state": "ENABLED"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "billingAccounts/012345-6789AB-CDEF01/budgets/cap-alpha-run",
+    "displayName": "Spend cap: proj-alpha - Cloud Run",
+    "budgetFilter": {
+      "projects": ["projects/111111111111"],
+      "services": ["services/152E-C115-5142"],
+      "creditTypesTreatment": "EXCLUDE_ALL_CREDITS",
+      "calendarPeriod": "MONTH"
+    },
+    "amount": {
+      "specifiedAmount": {
+        "currencyCode": "USD",
+        "units": "25",
+        "nanos": 0
+      }
+    },
+    "thresholdRules": [
+      {"thresholdPercent": 0.5, "spendBasis": "CURRENT_SPEND"},
+      {"thresholdPercent": 0.8, "spendBasis": "CURRENT_SPEND"},
+      {"thresholdPercent": 1.0, "spendBasis": "CURRENT_SPEND"}
+    ],
+    "notificationsRule": {
+      "enableProjectLevelRecipients": true
+    },
+    "spendCap": {
+      "inputState": "CONFIGURED",
+      "outputState": "CONFIGURED"
+    }
+  },
+  {
+    "name": "billingAccounts/012345-6789AB-CDEF01/budgets/cap-beta-vertex",
+    "displayName": "Spend cap: proj-beta - Vertex AI",
+    "budgetFilter": {
+      "projects": ["projects/222222222222"],
+      "services": ["services/C7E2-9256-1C43"],
+      "creditTypesTreatment": "EXCLUDE_ALL_CREDITS",
+      "calendarPeriod": "MONTH"
+    },
+    "amount": {
+      "specifiedAmount": {
+        "currencyCode": "USD",
+        "units": "40",
+        "nanos": 0
+      }
+    },
+    "thresholdRules": [
+      {"thresholdPercent": 0.5, "spendBasis": "CURRENT_SPEND"},
+      {"thresholdPercent": 0.8, "spendBasis": "CURRENT_SPEND"},
+      {"thresholdPercent": 1.0, "spendBasis": "CURRENT_SPEND"}
+    ],
+    "notificationsRule": {
+      "enableProjectLevelRecipients": true
+    },
+    "spendCap": {
+      "inputState": "CONFIGURED",
+      "outputState": "ENFORCED"
+    }
+  },
+  {
+    "name": "billingAccounts/012345-6789AB-CDEF01/budgets/alert-all-projects",
+    "displayName": "Account-wide alert budget",
+    "budgetFilter": {
+      "calendarPeriod": "MONTH",
+      "creditTypesTreatment": "INCLUDE_ALL_CREDITS"
+    },
+    "amount": {
+      "specifiedAmount": {
+        "currencyCode": "USD",
+        "units": "100",
+        "nanos": 0
+      }
+    },
+    "thresholdRules": [
+      {"thresholdPercent": 0.5, "spendBasis": "CURRENT_SPEND"},
+      {"thresholdPercent": 1.0, "spendBasis": "CURRENT_SPEND"}
+    ],
+    "notificationsRule": {
+      "pubsubTopic": "projects/proj-alpha/topics/billing-alerts"
+    }
+  },
+  {
+    "name": "billingAccounts/012345-6789AB-CDEF01/budgets/silent-compute-budget",
+    "displayName": "Silent Compute Budget",
+    "budgetFilter": {
+      "projects": ["projects/111111111111"],
+      "services": ["services/6F81-5844-456A"],
+      "calendarPeriod": "MONTH"
+    },
+    "amount": {
+      "specifiedAmount": {
+        "currencyCode": "USD",
+        "units": "200",
+        "nanos": 0
+      }
+    }
+  }
+]

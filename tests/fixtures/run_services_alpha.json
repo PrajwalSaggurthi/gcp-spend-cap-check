@@ -1,0 +1,72 @@
+[
+  {
+    "apiVersion": "serving.knative.dev/v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "web-svc-service-max",
+      "namespace": "111111111111",
+      "annotations": {
+        "run.googleapis.com/maxScale": "10"
+      }
+    },
+    "spec": {
+      "template": {
+        "metadata": {
+          "annotations": {}
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "serving.knative.dev/v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "web-svc-rev-max",
+      "namespace": "111111111111",
+      "annotations": {}
+    },
+    "spec": {
+      "template": {
+        "metadata": {
+          "annotations": {
+            "autoscaling.knative.dev/maxScale": "15"
+          }
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "serving.knative.dev/v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "api-no-max",
+      "namespace": "111111111111",
+      "annotations": {}
+    },
+    "spec": {
+      "template": {
+        "metadata": {
+          "annotations": {}
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "serving.knative.dev/v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "worker-high-max",
+      "namespace": "111111111111",
+      "annotations": {}
+    },
+    "spec": {
+      "template": {
+        "metadata": {
+          "annotations": {
+            "autoscaling.knative.dev/maxScale": "50"
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "createTime": "2026-11-01T10:00:00Z",
+    "displayName": "Unrestricted Dev Key",
+    "keyString": "FAKE-TEST-KEY-Unrestricted-123456",
+    "name": "projects/111111111111/locations/global/keys/key-unrestricted-1",
+    "restrictions": {}
+  },
+  {
+    "createTime": "2026-11-02T10:00:00Z",
+    "displayName": "Browser Key Missing Targets",
+    "keyString": "FAKE-TEST-KEY-Browser-654321",
+    "name": "projects/111111111111/locations/global/keys/key-no-targets-2",
+    "restrictions": {
+      "browserKeyRestrictions": {
+        "allowedReferrers": ["https://example.com/*"]
+      }
+    }
+  },
+  {
+    "createTime": "2026-11-03T10:00:00Z",
+    "displayName": "Client Gemini Key",
+    "keyString": "FAKE-TEST-KEY-Gemini-999888",
+    "name": "projects/111111111111/locations/global/keys/key-gemini-3",
+    "restrictions": {
+      "serverKeyRestrictions": {
+        "allowedIps": ["203.0.113.10"]
+      },
+      "apiTargets": [
+        {
+          "service": "generativelanguage.googleapis.com"
+        }
+      ]
+    }
+  },
+  {
+    "createTime": "2026-11-04T10:00:00Z",
+    "displayName": "Maps Backend Key",
+    "keyString": "FAKE-TEST-KEY-Maps-111222",
+    "name": "projects/111111111111/locations/global/keys/key-maps-4",
+    "restrictions": {
+      "serverKeyRestrictions": {
+        "allowedIps": ["203.0.113.11"]
+      },
+      "apiTargets": [
+        {
+          "service": "maps-backend.googleapis.com"
+        }
+      ]
+    }
+  }
+]

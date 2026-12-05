@@ -1,0 +1,6 @@
+{
+  "billingAccountName": "billingAccounts/012345-6789AB-CDEF01",
+  "billingEnabled": true,
+  "name": "projects/proj-alpha/billingInfo",
+  "projectId": "proj-alpha"
+}
